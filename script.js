@@ -69,3 +69,17 @@ function showCards(characters) {
 }
 
 loadPage();
+
+function nextPage() {
+  page = page + 1;
+  loadPage();
+}
+
+nextButton.addEventListener("click", nextPage);
+
+function prevPage() {
+  page = page - 1;
+  loadPage();
+}
+
+prevButton.addEventListener("click", prevPage);
